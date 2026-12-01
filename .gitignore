@@ -1,0 +1,24 @@
+# Maven y compilados Java
+target/
+*.war
+*.jar
+*.ear
+*.class
+
+# Configuración local con credenciales
+src/main/webapp/META-INF/context.xml
+
+# IDEs (NetBeans, IntelliJ, Eclipse, VS Code)
+nb-configuration.xml
+nbactions.xml
+.nb-gradle/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
